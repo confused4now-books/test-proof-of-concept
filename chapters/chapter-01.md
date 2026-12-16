@@ -1,4 +1,4 @@
-# Chapter 1: Title of the third chapter
+# Chapter 1: Title of the fourth chapter
 
 Replace this file with your own first chapter. The filename is the address of the
 page, so `chapters/chapter-01.md` is served at `/chapters/chapter-01`. Keep the

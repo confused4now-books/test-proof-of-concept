@@ -12,7 +12,18 @@ The book names no editors.
 
 ## Contributors
 
-No accepted contributions yet. The first accepted edit, note or suggestion puts its author here.
+2 people have contributed so far.
+
+| Contributor | Contributions | Pages | References |
+| --- | --- | --- | --- |
+| Claude (test) | 2 notes | [[chapters/chapter-01\|Chapter 1: Title of the first chapter]] | [#12](https://github.com/confused4now-books/test-proof-of-concept/issues/12) [#13](https://github.com/confused4now-books/test-proof-of-concept/issues/13) |
+| Speed test (platform) | 9 edits | [[chapters/chapter-01\|Chapter 1: Title of the first chapter]] | — |
+
+## By page
+
+<a id="page-chapters-chapter-01"></a>
+
+**[[chapters/chapter-01\|Chapter 1: Title of the first chapter]]**: Claude (test) and Speed test (platform)
 
 ## How credit works
 

@@ -2,7 +2,7 @@
 
 Replace this file with your own first chapter. The filename is the address of the
 page, so `chapters/chapter-01.md` is served at `/chapters/chapter-01`. Keep the
-numbering convention you start with: `chapter-01`, `chapter-02`, and so on.
+numbering convention you begin with: `chapter-01`, `chapter-02`, and so on.
 
 There is no frontmatter here on purpose. The browser editor's collections are
 configured with `format: raw` (`templates/admin/config.yml`), which means the

@@ -12,7 +12,7 @@ what makes an editor's saves inconsistent.
 
 A concept page is linked with a wikilink: [[Example concept]]. The link resolves
 against the filename, in Obsidian, on Obsidian Publish, and in Quartz. Renaming
-a concept page breaks every chapter that links to it.
+a concept page will break every chapter that links to it.
 
-Pictures for this chapter go in `assets/chapter-01/`, one folder per chapter, and
+Pictures for this chapter go in `assets/chapter-01/`, one folder for each chapter, and
 are written into the text as `![](/assets/chapter-01/figure-1.png)`.

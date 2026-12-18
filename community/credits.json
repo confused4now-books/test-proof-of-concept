@@ -1,34 +1,4 @@
 {
   "version": 1,
-  "contributors": [
-    {
-      "name": "Claude (test)",
-      "counts": {
-        "edit": 0,
-        "note": 2,
-        "suggestion": 0,
-        "commit": 0
-      },
-      "contributions": [
-        {
-          "kind": "note",
-          "ref": "#12",
-          "url": "https://github.com/confused4now-books/test-proof-of-concept/issues/12",
-          "date": "2026-12-18",
-          "pages": [
-            "chapters/chapter-01.md"
-          ]
-        },
-        {
-          "kind": "note",
-          "ref": "#13",
-          "url": "https://github.com/confused4now-books/test-proof-of-concept/issues/13",
-          "date": "2026-12-18",
-          "pages": [
-            "chapters/chapter-01.md"
-          ]
-        }
-      ]
-    }
-  ]
+  "contributors": []
 }

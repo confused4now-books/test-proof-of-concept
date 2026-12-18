@@ -1,0 +1,6 @@
+# Credit overrides (see docs/editing-the-textbook.md, "Reading the history").
+# Test and automation identities: never named in the history, the credits or the
+# contributors page (History v2, 18 Dec 2026). Their changes still count.
+hide:
+  - Speed test (platform)
+  - History Test Reader

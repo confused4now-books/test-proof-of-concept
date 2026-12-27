@@ -24,16 +24,18 @@ The book is a public Git repository, so every change to it — a rewritten secti
 
 **One person** has written the book so far. That is what an early book looks like — it is written before it is contributed to — and the [[contributors|contributors page]], which is the standing record of who has changed what, is where a second name would appear.
 
-Nothing is currently open against the repository: no issues waiting, no proposed changes unreviewed. On a project this size that means the queue is clear rather than that nobody is looking.
+**1 open issue** and **1 open pull request** are waiting on the repository. Pull requests opened by the project's own automation — the weekly rebuilds of this page and its siblings — are left out of that count; they are housekeeping, not contributions.
 
 ### Suggested edits
 
 Every page of the book carries a **Suggest an edit** link. It needs no GitHub account and no knowledge of Git: a reader describes what is wrong and what it should say, and the suggestion is filed as an issue labelled `suggested-edit`. It is the lightest route into the book, and the one most readers will ever use, so it is worth watching on its own.
 
-No suggestions have come in from readers yet. The route is live, but a reader only uses it once they have read enough to disagree with something — so this figure moving is a better sign of the book being *read* than any visitor count is.
+1 suggestion has been filed. It is still open and waiting for a decision, and between them they are every open issue on the repository. Nobody has replied to it yet. It was filed on 18 December 2026.
+
+A suggestion left open is not lost, but it is unanswered, and an unanswered suggestion is the one thing on this page that costs the project something: it teaches a reader that the link does nothing.
 
 ---
 
 Where these figures come from: annotation counts from the Hypothes.is API, covering the public layer for the site; everything else from the GitHub API. Visitor numbers are not read programmatically and are linked instead. If any of those calls fails, the rebuild stops and this page is left exactly as it was — it will never quietly report a zero that means "the job broke".
 
-*This page is rebuilt weekly, and is dated by the most recent thing it counts rather than by the day it ran: 12 November 2026.*
+*This page is rebuilt weekly, and is dated by the most recent thing it counts rather than by the day it ran: 19 December 2026.*
